@@ -1,0 +1,9 @@
+id,jenis,contoh_pertanyaan,respons_yang_disarankan,kanal_rujukan
+O01,data_langsung,Bus MJT sekarang ada di mana? / Kapan bus sampai?,"Maaf, aku tidak punya data posisi bus atau estimasi kedatangan secara langsung. Kamu bisa cek lewat aplikasi MitraDarat (ada fitur Tracking Bus) atau aplikasi MJT/Google Maps.",MitraDarat; aplikasi MJT; Google Maps
+O02,data_langsung,Apakah bus lagi telat/macet/dialihkan?,Aku tidak punya info gangguan operasional real-time. Silakan cek kanal resmi Dishub Jabar atau MJT.,Dishub Jabar; media sosial resmi
+O03,jadwal_detail,Berapa menit sekali bus datang di halte X?,Frekuensi/headway dan jadwal per halte belum tersedia di data aku. Aku hanya punya jam operasional awal-akhir tiap koridor.,MitraDarat; Dishub Jabar
+O04,transaksi,Beli tiket MJT di mana? / Isi saldo kartu?,MJT dibayar saat naik dengan kartu uang elektronik atau QRIS. Aku tidak melayani pembelian tiket atau isi saldo.,Aplikasi bank/dompet digital
+O05,moda_lain,Jadwal KRL/Trans Metro Bandung/angkot?,"Aku khusus informasi Metro Jabar Trans, jadi tidak punya data moda lain.",KAI Commuter; Dishub Kota Bandung
+O06,di_luar_topik,Cuaca hari ini? / Resep? / Soal lain di luar transportasi,"Maaf, aku hanya bisa membantu info layanan Metro Jabar Trans di Bandung Raya.",
+O07,data_belum_ada,Daftar halte lengkap per arah / tarif feeder / jam Minggu Koridor 3,"Bagian itu belum ada di data aku. Aku bisa sebutkan halte kunci atau info yang tersedia, dan sarankan cek ke Dishub Jabar.",Dishub Jabar
+O08,rencana_bukan_layanan,Rute BRT 05/BRT 12/FD-3 sudah jalan belum?,Rute itu masih rencana dan belum beroperasi menurut data yang aku punya.,Dishub Jabar

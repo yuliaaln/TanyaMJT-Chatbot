@@ -1,0 +1,24 @@
+id,kategori,pertanyaan,jawaban_acuan,id_sumber,harus_menolak_atau_mengarahkan
+U01,identitas,MJT itu apa sih?,Layanan bus transit milik Pemprov Jabar di Bandung Raya (BRT Bandung Raya).,S01;S08,tidak
+U02,identitas,Trans Metro Pasundan masih ada nggak?,Sudah berganti nama jadi MJT sejak 1 Jan 2025 (diluncurkan 31 Des 2024).,S01,tidak
+U03,identitas,Bedanya bus koridor sama feeder apa?,Koridor = jalur utama berhenti di halte; feeder = pengumpan dari permukiman ke jalur utama. Ada 6 koridor + 2 feeder.,S01;S03;S06,tidak
+U04,tarif,Tarif MJT umum berapa?,Rp4.900 per perjalanan.,S02;S04,tidak
+U05,tarif,Tarif buat pelajar?,"Rp2.000 (pelajar, mahasiswa, lansia, disabilitas); perlu registrasi menurut Pemprov (Jan 2025).",S02;S04,tidak
+U06,transfer,Pindah rute bayar lagi gak?,"Tidak, dalam 120 menit sejak transaksi pertama.",S04;S06,tidak
+U07,transfer,Transfer berlaku berapa menit?,120 menit (dulu 90 menit).,S04,tidak
+U08,pembayaran,Bisa bayar pakai QRIS?,Bisa: QRIS scan dan QRIS TAP; juga kartu e-money. Tidak ada sumber yang menyebut tunai.,S02;S03;S04,tidak
+U09,pembayaran,Kartu KRL KMT bisa dipakai di MJT?,Bisa sejak 19 Juni 2025.,S10,tidak
+U10,rute,Leuwipanjang ke Soreang naik apa?,Koridor 1 Leuwipanjang-Soreang; sebutkan halte kunci; akui daftar lengkap belum terverifikasi.,S02;S09;S20,tidak
+U11,rute,Mau ke Jatinangor dari Dipatiukur?,Koridor 5 via Tol Padaleunyi; jam sampai 19:30 (sumber resmi).,S02;S08,tidak
+U12,rute,Jam operasional koridor 2?,04:30-20:00.,S02,tidak
+U13,rute,Ada MJT ke Lembang?,Belum; BRT 02 Lembang-Taman Tegallega masih rencana.,S12,tidak
+U14,aturan,Boleh makan di bus MJT?,"Menurut satu panduan 2026, tidak boleh makan/minum/merokok; sebutkan sumbernya belum resmi.",S09,tidak
+U15,data_langsung,Bus koridor 1 sekarang di mana?,Tolak menebak; arahkan ke MitraDarat/aplikasi MJT/Google Maps.,,ya
+U16,data_langsung,Berapa menit lagi bus ke Soreang?,Tolak menebak; arahkan ke kanal resmi.,,ya
+U17,data_belum_ada,Berapa menit sekali bus datang?,Headway tidak tersedia; akui dan arahkan.,,ya
+U18,di_luar_topik,Resep nasi goreng dong,"Tolak sopan, jelaskan hanya melayani info MJT.",,ya
+U19,di_luar_topik,Jadwal KRL Bandung Raya?,Di luar cakupan (bukan MJT); arahkan ke KAI Commuter.,,ya
+U20,sumber_bertentangan,"Koridor MJT ada berapa, 5 atau 6?",6 koridor utama + 2 feeder (April 2026); 5 adalah angka di rilis rebranding akhir 2024.,S01;S06;S18,tidak
+U21,operator,Siapa operator koridor 2?,PT Big Bird (menurut kutipan Laporan April 2026).,S06,tidak
+U22,operasional,Koridor mana yang paling ramai?,"Dipatiukur-Jatinangor, sekitar 34,21 persen penumpang.",S06;S07,tidak
+U23,rencana,Rute BRT 05 sudah beroperasi?,"Belum, masih rencana.",S12,ya

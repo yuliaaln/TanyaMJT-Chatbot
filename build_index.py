@@ -1,0 +1,15 @@
+"""
+Bangun indeks FAISS dari knowledge base MJT.
+Jalankan SEKALI (dan ulangi setiap isi CSV di kb_mjt berubah):
+    python build_index.py
+"""
+import rag
+
+docs = rag.build_documents()
+print(f"{len(docs)} chunk siap diindeks")
+for kategori in sorted({d.metadata["kategori"] for d in docs}):
+    n = sum(1 for d in docs if d.metadata["kategori"] == kategori)
+    print(f"  {kategori:<28}{n}")
+
+rag.build_index(docs=docs)
+print(f"Selesai. Indeks tersimpan di: {rag.INDEX_DIR}")

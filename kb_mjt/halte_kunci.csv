@@ -1,0 +1,60 @@
+id,kode_koridor,urutan_dalam_sumber,nama_halte_atau_titik,arah,tanggal_sumber,id_sumber,status_verifikasi,catatan
+H001,K1,1,Terminal Leuwipanjang,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H002,K1,2,Hotel Grand Pasundan,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H003,K1,3,Bumi Kopo Kencana,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H004,K1,4,Mall Festival Citylink,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H005,K1,5,SPBU Pasir Koja,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H006,K1,6,Hotel Soreang,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H007,K1,7,Halte RSUD Otto Iskandar Dinata,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H008,K2,1,Bale Pare,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H009,K2,2,Masjid Ar-Ridwan,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H010,K2,3,BRI Cimahi,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H011,K2,4,RSUD Cibabat,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H012,K2,5,Dungus Cariang,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H013,K2,6,RS Kebon Jati,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H014,K2,7,Lembong,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H015,K3,1,Masjid Al-Amanah,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H016,K3,2,Masjid Jami Baitul Huda,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H017,K3,3,Borma Bojongsoang,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H018,K3,4,Pasar Kordon,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H019,K3,5,PT LEN Industri,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H020,K3,6,Taman Tegallega,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H021,K3,7,Yogya Kepatihan,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H022,K3,8,Alun-Alun Bandung,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H023,K4,1,RS Immanuel,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H024,K4,2,PT INTI,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H025,K4,3,UNPAD Dipatiukur (Dago),belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H026,K5,1,Panatayuda,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H027,K5,2,Lapangan Gasibu,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H028,K5,3,Pusdai,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H029,K5,4,Lapangan Supratman,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H030,K5,5,Taman Pramuka,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H031,K5,6,Bandung Creative Hub,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H032,K5,7,Hotel Horison,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H033,K5,8,PT INTI,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H034,K5,9,Simpang By Pass Soekarno-Hatta,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H035,K5,10,SPBU Moh. Toha,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H036,K5,11,Cileunyi,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H037,K5,12,IPDN,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H038,K5,13,UNPAD Jatinangor,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H039,K5,14,Jatinangor Town Square,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H040,K6,1,RS Immanuel,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H041,K6,2,PT INTI,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H042,K6,3,Griya Bandung Asri Majalaya,belum_tersedia,2026-08-14,S09,belum_diverifikasi,"Halte kunci, bukan daftar lengkap. Urutan mengikuti penulisan sumber; arah pergi/pulang tidak dinyatakan."
+H043,K1,1,Terminal Leuwipanjang,tidak_dinyatakan_sirkuit,,S20,belum_diverifikasi,Urutan 17 titik K1 dari panduan Trip.com (cuplikan). Laporan April 2026 menyebut K1 punya 17 halte. Cocokkan dengan sumber resmi sebelum dipakai sebagai daftar lengkap.
+H044,K1,2,Hotel Grand Pasundan,tidak_dinyatakan_sirkuit,,S20,belum_diverifikasi,Urutan 17 titik K1 dari panduan Trip.com (cuplikan). Laporan April 2026 menyebut K1 punya 17 halte. Cocokkan dengan sumber resmi sebelum dipakai sebagai daftar lengkap.
+H045,K1,3,Bumi Kopo Kencana,tidak_dinyatakan_sirkuit,,S20,belum_diverifikasi,Urutan 17 titik K1 dari panduan Trip.com (cuplikan). Laporan April 2026 menyebut K1 punya 17 halte. Cocokkan dengan sumber resmi sebelum dipakai sebagai daftar lengkap.
+H046,K1,4,Mall Festival Citylink,tidak_dinyatakan_sirkuit,,S20,belum_diverifikasi,Urutan 17 titik K1 dari panduan Trip.com (cuplikan). Laporan April 2026 menyebut K1 punya 17 halte. Cocokkan dengan sumber resmi sebelum dipakai sebagai daftar lengkap.
+H047,K1,5,Simpang Pasir Koja 1,tidak_dinyatakan_sirkuit,,S20,belum_diverifikasi,Urutan 17 titik K1 dari panduan Trip.com (cuplikan). Laporan April 2026 menyebut K1 punya 17 halte. Cocokkan dengan sumber resmi sebelum dipakai sebagai daftar lengkap.
+H048,K1,6,Hotel Soreang A,tidak_dinyatakan_sirkuit,,S20,belum_diverifikasi,Urutan 17 titik K1 dari panduan Trip.com (cuplikan). Laporan April 2026 menyebut K1 punya 17 halte. Cocokkan dengan sumber resmi sebelum dipakai sebagai daftar lengkap.
+H049,K1,7,Mall Pelayanan Publik,tidak_dinyatakan_sirkuit,,S20,belum_diverifikasi,Urutan 17 titik K1 dari panduan Trip.com (cuplikan). Laporan April 2026 menyebut K1 punya 17 halte. Cocokkan dengan sumber resmi sebelum dipakai sebagai daftar lengkap.
+H050,K1,8,Plaza Pemkab Bandung,tidak_dinyatakan_sirkuit,,S20,belum_diverifikasi,Urutan 17 titik K1 dari panduan Trip.com (cuplikan). Laporan April 2026 menyebut K1 punya 17 halte. Cocokkan dengan sumber resmi sebelum dipakai sebagai daftar lengkap.
+H051,K1,9,Simpang Desa Soreang,tidak_dinyatakan_sirkuit,,S20,belum_diverifikasi,Urutan 17 titik K1 dari panduan Trip.com (cuplikan). Laporan April 2026 menyebut K1 punya 17 halte. Cocokkan dengan sumber resmi sebelum dipakai sebagai daftar lengkap.
+H052,K1,10,Pasar Ikan Modern,tidak_dinyatakan_sirkuit,,S20,belum_diverifikasi,Urutan 17 titik K1 dari panduan Trip.com (cuplikan). Laporan April 2026 menyebut K1 punya 17 halte. Cocokkan dengan sumber resmi sebelum dipakai sebagai daftar lengkap.
+H053,K1,11,RSUD Otto Iskandar Dinata,tidak_dinyatakan_sirkuit,,S20,belum_diverifikasi,Urutan 17 titik K1 dari panduan Trip.com (cuplikan). Laporan April 2026 menyebut K1 punya 17 halte. Cocokkan dengan sumber resmi sebelum dipakai sebagai daftar lengkap.
+H054,K1,12,Samsat Soreang,tidak_dinyatakan_sirkuit,,S20,belum_diverifikasi,Urutan 17 titik K1 dari panduan Trip.com (cuplikan). Laporan April 2026 menyebut K1 punya 17 halte. Cocokkan dengan sumber resmi sebelum dipakai sebagai daftar lengkap.
+H055,K1,13,Geo Dipa Energi,tidak_dinyatakan_sirkuit,,S20,belum_diverifikasi,Urutan 17 titik K1 dari panduan Trip.com (cuplikan). Laporan April 2026 menyebut K1 punya 17 halte. Cocokkan dengan sumber resmi sebelum dipakai sebagai daftar lengkap.
+H056,K1,14,Sumbersari Junction,tidak_dinyatakan_sirkuit,,S20,belum_diverifikasi,Urutan 17 titik K1 dari panduan Trip.com (cuplikan). Laporan April 2026 menyebut K1 punya 17 halte. Cocokkan dengan sumber resmi sebelum dipakai sebagai daftar lengkap.
+H057,K1,15,Pasar Caringin,tidak_dinyatakan_sirkuit,,S20,belum_diverifikasi,Urutan 17 titik K1 dari panduan Trip.com (cuplikan). Laporan April 2026 menyebut K1 punya 17 halte. Cocokkan dengan sumber resmi sebelum dipakai sebagai daftar lengkap.
+H058,K1,16,Leuwi Panjang Soekarno Hatta,tidak_dinyatakan_sirkuit,,S20,belum_diverifikasi,Urutan 17 titik K1 dari panduan Trip.com (cuplikan). Laporan April 2026 menyebut K1 punya 17 halte. Cocokkan dengan sumber resmi sebelum dipakai sebagai daftar lengkap.
+H059,K1,17,Terminal Leuwipanjang,tidak_dinyatakan_sirkuit,,S20,belum_diverifikasi,Urutan 17 titik K1 dari panduan Trip.com (cuplikan). Laporan April 2026 menyebut K1 punya 17 halte. Cocokkan dengan sumber resmi sebelum dipakai sebagai daftar lengkap.

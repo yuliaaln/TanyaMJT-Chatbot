@@ -1,0 +1,7 @@
+id,kategori,tarif_rp,syarat,berlaku_mulai,berlaku_sampai,tanggal_sumber,id_sumber,status_verifikasi,status_aktif,catatan
+T01,umum,4900,Tarif flat per perjalanan satu arah di koridor utama. Tarif feeder belum terkonfirmasi.,,,2026-05-30,S02;S04;S05;S09,terverifikasi_resmi,ya,Konsisten di sumber resmi Jan 2025 dan media 2025-2026. Tarif feeder belum ada di sumber.
+T02,pelajar_mahasiswa_lansia_disabilitas,2000,"Perlu registrasi tarif khusus (S02, Jan 2025). S05 (Jan 2025) menyebut pelajar dan lansia. S09 (Agu 2026) menulis pelajar berseragam dan lansia. S04 (Mei 2026) menyebut pelajar, mahasiswa, lansia, dan penyandang disabilitas.",2023-07-01,,2026-05-30,S02;S04;S05;S08;S09,konflik,ya,"Besaran Rp2.000 konsisten. Syarat/cara membuktikan berbeda antar sumber. S08 masih menulis gratis, kemungkinan usang."
+T03,anak_di_bawah_5_tahun,0,Usia di bawah 5 tahun.,,,,S11,belum_diverifikasi,ya,Hanya satu sumber pembanding. Jangan dinyatakan pasti.
+T04,tarif_lama_2021_umum,5000,Tarif awal Trans Metro Pasundan Des 2021 (sebelum MJT).,2021-12-27,,2021-12-27,S14,usang,tidak,Arsip. Jangan dipakai untuk menjawab tarif sekarang.
+T05,tarif_lama_2021_pelajar,2500,Tarif awal pelajar Des 2021.,2021-12-27,,2021-12-27,S14,usang,tidak,Arsip.
+T06,lansia_gratis_ktp_sim,0,Lansia gratis dengan menunjukkan KTP/SIM (versi lama ensiklopedia).,,,,S11,usang,tidak,"Bertentangan dengan S02, S04, dan S05 (Rp2.000). Jangan dipakai."

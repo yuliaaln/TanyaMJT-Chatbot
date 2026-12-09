@@ -1,0 +1,7 @@
+id,metode,keterangan,berlaku_mulai,tanggal_sumber,id_sumber,status_verifikasi,status_aktif,catatan
+P01,kartu_uang_elektronik,"Tap kartu di pembaca kartu dalam bus. Kartu yang disebut: Flazz BCA, e-Money Mandiri, TapCash BNI, BRIZZI BRI, dan Kartu Multi Trip (KMT). Pembayaran sepenuhnya non-tunai.",,2026-05-30,S02;S04,terverifikasi_resmi,ya,S02 menyebut semua kartu e-money bisa dipakai.
+P02,qris_scan,Pindai kode QRIS di bus dengan aplikasi mobile banking atau dompet digital.,,2025-01-19,S02;S09,terverifikasi_resmi,ya,
+P03,qris_tap,"QRIS TAP (tanpa pindai, memakai NFC) digunakan di MJT dan feeder. Diluncurkan Dishub Jabar bersama BI Jabar pada 24 Oktober 2025.",2025-10-24,2025-10-24,S03,terverifikasi_resmi,ya,
+P04,kmt_kai_commuter,Kartu Multi Trip (KMT) KAI Commuter bisa dipakai membayar tiket bus MJT mulai 19 Juni 2025.,2025-06-19,2025-06-19,S10,terverifikasi_resmi,ya,Hanya cuplikan (halaman gagal dibuka). Cuplikan menyebut lima koridor utama per Juni 2025.
+P05,bayar_saat_naik,Pembayaran hanya dilakukan saat naik. Tidak perlu tap atau pindai lagi saat turun.,,2026-08-14,S09,belum_diverifikasi,ya,Hanya dari panduan wisata.
+P06,tunai,Tidak ditemukan sumber yang menyebut bus menerima uang tunai. Sumber 2026 menyebut sistem non-tunai penuh.,,2026-05-30,S04,terverifikasi_media,tidak,

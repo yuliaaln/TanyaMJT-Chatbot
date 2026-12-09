@@ -1,0 +1,6 @@
+id,topik,isi,tanggal_sumber,id_sumber,status_verifikasi,status_aktif,catatan
+F01,daftar_feeder,Ada 2 feeder: FD-1 (Simpang Soetta Kiaracondong - Pasar Baru ABC) dan FD-2 (Simpang Cicadas Kiaracondong - Plaza Telkom Rajawali).,2026-05-28,S06;S08,belum_diverifikasi,ya,Nama rute hanya dari Wikipedia.
+F02,armada_dan_mitra,Feeder MJT memakai 22 kendaraan (Okt 2025). Dua feeder bekerja sama dengan Kobanter Baru.,2025-10-24,S03;S06,terverifikasi_media,ya,
+F03,pembayaran_feeder,Feeder menerima pembayaran QRIS TAP sejak 24 Oktober 2025.,2025-10-24,S03,terverifikasi_resmi,ya,
+F04,tarif_feeder,Tarif feeder dan aturan transfer dari/ke feeder tidak ditemukan di sumber yang dibaca.,,,belum_tersedia,ya,Minta data ke Dishub Jabar.
+F05,rencana_feeder_soreang_ciwidey,"Direncanakan feeder FD-3 Soreang - Ciwidey dan perpanjangan layanan Leuwipanjang - Hotel Soreang hingga kawasan wisata Ciwidey (16,60 km, rekomtek). Rute Tegalluar-Majalaya via Sapan juga akan dialihkan menjadi feeder.",2026-05-13,S08;S12;S16,belum_diverifikasi,rencana,"Rencana, bukan layanan aktif."
